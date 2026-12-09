@@ -2772,6 +2772,11 @@ local function EnsureImmunityBoonEffect(damageType, amount)
         source = "Montage",
         description = T("montage.boon.immunity_description", { damage_type = damageType, amount = amount }),
         custom = true,
+        --A boon, so it shows as a buff: green-tinted bottle-with-cross icon
+        --from the ongoingEffects icon library.
+        iconid = "d953f55d-53b3-44da-8ad8-d1f6511cf666",
+        display = { bgcolor = "#4fd45cff", hueshift = 0, saturation = 1, brightness = 1 },
+        buffType = "buff",
     }
     effect.modifiers = {
         CharacterModifier.new{
